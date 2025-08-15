@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de productos</title>
+    <style>
+        :root {
+            --color-primario: rgb(43, 93, 150);
+            --color-secundario: #b09cff;
+            --color-fondo: #e4e3e6;
+            --espacio-base: 1rem;
+            --font-size: 1rem;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #e0f7fa; /* Color pastel rosa claro */
+        }
+
+        .navbar {
+            background-color: var(--color-primario);
+            padding: 1.5rem; /* Menos padding para navbar más compacto */
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            height: 100px; /* Fija el alto del navbar */
+        }
+
+        .navbar__list {
+            display: flex;
+            list-style: none;
+            margin: auto;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+
+        .navbar__item {
+            margin: 0 calc(var(--espacio-base) / 2);
+            font-size: var(--font-size);
+        }
+
+        .navbar__link {
+            color: #f0f0f0;
+            text-decoration: none;
+        }
+
+        .contenedor {
+            margin-top: 120px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--espacio-base);
+            padding: var(--espacio-base);
+        }
+
+        .tarjeta {
+            position: relative;
+            padding: 0.5rem;
+            background-color: var(--color-fondo);
+            border: 1px solid var(--color-secundario);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            min-height: 180px;
+            max-width: 220px;
+        }
+
+        .boton {
+            position: relative;
+            bottom: -18%;
+            right: 0%;
+            background-color: rgb(122, 60, 89);
+            color: white;
+            padding: 0.5rem;
+            font-size: var(--font-size);
+            border: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .contenedor {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .navbar__list {
+                flex-direction: column;
+                align-items: center;
+            }
+            .navbar__item {
+                margin: 0 calc(var(--espacio-base) / 2) 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <img src="assetss/images/logo1.png" alt="Logo" style="height:180px; margin-right:1rem;">
+        <ul class="navbar__list" style="align-items: center;">
+            <li class="navbar__item"><a href="index.html" class="navbar__link" target="_blank">Blanck</a></li>
+            <li class="navbar__item"><a href="index.html" class="navbar__link"  target="_self">Self</a></li>
+            <li class="navbar__item"><a href="index.html" class="navbar__link"  target="_parent">Parent</a></li>
+            <li class="navbar__item"><a href="index.html" class="navbar__link"  target="_top">Top</a></li>
+            <li class="navbar__item" style="display: flex; align-items: center;">
+                <img src="assetss/images/carrito.png" alt="Carrito de compras" style="height:40px; margin-left:0.5rem;">
+            </li>
+        </ul>
+    </nav>
+
+    <div>
+        <h1 style="color: black; text-align: left; margin-top: 50px; margin-bottom: 0.5rem;">Para ella</h1>
+        <div class="contenedor">
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-1.png" alt="La Vie Est Belle" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">La Vie Est Belle</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$600.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$450.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-2.png" alt="Flowerbomb" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Flowerbomb</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$580.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$430.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-3.png" alt="Chanel No 5" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Chanel No 5</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$700.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$520.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-4.png" alt="Good Girl" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Good Girl</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$540.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$410.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-5.png" alt="Black Opium" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Black Opium</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$560.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$420.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-6.png" alt="J’adore" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">J’adore</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$620.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$470.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-7.png" alt="Si (Giorgio)" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Si (Giorgio)</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$590.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$440.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-8.png" alt="Alien (Mugler)" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Alien (Mugler)</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$610.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$460.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-9.png" alt="Portrait of a Lady" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Portrait of a Lady</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$800.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$600.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-10.png" alt="Parfums de Marly" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Parfums de Marly</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$850.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$650.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-11.png" alt="Bleu de Chanel" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Bleu de Chanel</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$750.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$570.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-12.png" alt="One Millon" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">One Millon</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$530.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$400.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-13.png" alt="Sauvage" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Sauvage</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$670.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$500.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-14.png" alt="Creed" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Creed</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$900.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$700.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-15.png" alt="Aqua de GIO" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Aqua de GIO</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$560.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$420.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+            <div class="tarjeta">
+                <img src="assetss/images/product-thumb-16.png" alt="Santal 33" style="width:100%; height:auto; max-height:150px; object-fit:cover;">
+                <h2 class="titulo">Santal 33</h2>
+                <div style="margin-bottom: 0.5rem;">
+                    <del>$990.000</del>
+                    <span class="text-dark fw-semibold" style="font-weight:600; color:#222;">$750.000</span>
+                </div>
+                <button class="boton" style="position: static; margin-top: 1rem;" onclick="alert('Su producto se ha agregado correctamente')">Añadir al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    
+
+</body>
+</html>

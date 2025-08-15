@@ -1,0 +1,93 @@
+/* 
+
+Unidades de medida:
+
+Absolutas: px - pixeles, cm - centimetros, mm - milimetros, 
+in - pulgadas, pt - puntos, pc - picas
+
+
+
+
+
+Relativas:
+
+em - relativa al tamaño de la fuente padre
+rem - relativa al tamaño de la fuente raiz
+% - relativa al tamaño del elemento padre
+(viewport width) vw - relativa al ancho de la ventana 1vw = 1%
+(viewport height) vh - relativa al alto de la ventana 1vh = 1%
+
+*/
+
+
+
+        @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+        body {
+            font-family: 'Josefin Sans';
+        }
+
+        h1 {
+            color: lightseagreen;
+            background-color: rgba(211, 20, 179, 0.274);
+            text-align: center;
+            /* font-size: 42px; */
+            border: 3px double blue;
+            font-weight: inherit;
+            width: 50%;
+            height: 50px;
+        }
+
+        /* .titulo {
+            background-color: black;
+            width: 30%;
+            height: 50px;
+            border: 3px solid red;
+            border-radius: 20px;
+        }
+         */
+
+        /* div {
+            background-color: black;
+            width: 30%;
+            height: 50px;
+            border: 3px solid red;
+            border-radius: 20px;
+        } */
+
+        div.titulo {
+            background-color: black;
+            width: 30%;
+            height: 50px;
+            border: 3px solid red;
+            border-radius: 20px;
+        }
+
+
+        #parrafo {
+            background-color: rgb(102, 149, 219);
+            width: 24%;
+            height: 20px;
+            border: 3px solid rgb(156, 151, 151);
+            border-radius: 3px;
+            transition: transform 2s linear 3s;
+                    }
+
+        #parrafo:hover {
+            transform: scale(3.05);
+            box-shadow: 0 0 10px 10px rgb(102, 149, 219);
+        }
+
+ .boton {
+    width: 250cm;;
+    height: 50cm;
+    font-size: 16cm;
+ }
+
+ .contenedor {
+    margin-top: 0; /* Sin espacio extra arriba */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+    gap: var(--espacio-base);
+    padding: var(--espacio-base);
+}
